@@ -1,0 +1,13 @@
+id,date,time_cst,provider,region,environment,latency_type,latency_ms,download,unit,upload_mbps,lost,sent,availability_pct,window,notes,source
+001,2026-05-02,12:37,极速123,香港01,珠海联通 5Gbps,RTT,92,,,,2,5,,,AnyTLS；HTTP延迟94ms；全场27秒,https://sellvpn.net/posts/jisu123-review-2026/
+002,2026-05-02,12:37,极速123,香港02,珠海联通 5Gbps,RTT,100,,,,0,5,,,AnyTLS；HTTP延迟255ms；全场27秒,https://sellvpn.net/posts/jisu123-review-2026/
+003,2026-10-08,20:43,光年梯,香港,Siilas · MacBook Wi-Fi,,,121.46,Mbps,,,,,,客户端单次测速；年份按文章上下文,https://sellvpn.net/posts/guangnianti-review-2026/
+004,2026-10-10,19:15,杏花云,香港,广西移动 2Gbps · SpeedCentre+,HTTPS请求中位数,415,21.07,MB/s,,,,,,5节点组均速；全场21节点仅20个延迟读数,https://sellvpn.net/posts/xinghuayun-review-2026/
+005,2026-10-10,19:15,杏花云,日本,广西移动 2Gbps · SpeedCentre+,HTTPS请求中位数,529,40.97,MB/s,,,,,,5节点组均速；全场21节点仅20个延迟读数,https://sellvpn.net/posts/xinghuayun-review-2026/
+006,2026-10-10,19:15,杏花云,美国,广西移动 2Gbps · SpeedCentre+,HTTPS请求中位数,1131,28.74,MB/s,,,,,,5节点组均速；全场21节点仅20个延迟读数,https://sellvpn.net/posts/xinghuayun-review-2026/
+007,2026-11-04,09:01,光年梯,日本,Siilas · MacBook Wi-Fi,,,526.40,Mbps,,,,,,地区与时段均变化；年份按文章上下文,https://sellvpn.net/posts/guangnianti-review-2026/
+008,2026-11-04,21:01,网际快车,香港,联通家宽至桃园 · Speedtest,空载,200,182.31,Mbps,41.43,,,,,单次截图无直连对照；年份按文章上下文,https://sellvpn.net/posts/wangjikuai-review-2026/
+009,2026-11-19,,山水云,未披露,JichangView,平台延迟,104.50,358.40,Mbps,,,,98.72,当日,第三方汇总；分母未公开,https://sellvpn.net/posts/shanshuiyun-review-2026/
+010,2026-11-20,,山水云,未披露,GateRank,平台中位数,276.07,172.32,Mbps,,,,100,近30天,第三方汇总；分母未公开,https://sellvpn.net/posts/shanshuiyun-review-2026/
+011,2026-12-03,,小明Cloud,随机节点,机场推荐View,平台延迟,32.9,241.4,Mbps,,,,,,年份按文章上下文；随机抽测,https://sellvpn.net/posts/xiaomingcloud-review-2026/
+012,2026-12-05,,小明Cloud,随机节点,机场推荐View,平台延迟,119.7,400,Mbps,,,,,,年份按文章上下文；触及400Mbps探针上限,https://sellvpn.net/posts/xiaomingcloud-review-2026/

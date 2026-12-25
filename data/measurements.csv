@@ -11,3 +11,9 @@ id,date,time_cst,provider,region,environment,latency_type,latency_ms,download,un
 010,2026-11-20,,山水云,未披露,GateRank,平台中位数,276.07,172.32,Mbps,,,,100,近30天,第三方汇总；分母未公开,https://sellvpn.net/posts/shanshuiyun-review-2026/
 011,2026-12-03,,小明Cloud,随机节点,机场推荐View,平台延迟,32.9,241.4,Mbps,,,,,,年份按文章上下文；随机抽测,https://sellvpn.net/posts/xiaomingcloud-review-2026/
 012,2026-12-05,,小明Cloud,随机节点,机场推荐View,平台延迟,119.7,400,Mbps,,,,,,年份按文章上下文；触及400Mbps探针上限,https://sellvpn.net/posts/xiaomingcloud-review-2026/
+013,2026-12-24,23:17,SellVPN 免费订阅,,macOS · 独立 Mihomo,HTTPS 成功请求耗时中位数,1437,,,,,,,,SS 152，HTTPS 1/3 通过，5 MB 下载未测,https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md
+014,2026-12-24,23:17,SellVPN 免费订阅,,macOS · 独立 Mihomo,HTTPS 成功请求耗时中位数,2141.5,,,,,,,,SS 160，HTTPS 2/3 通过，5 MB 下载未完成,https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md
+015,2026-12-24,23:17,SellVPN 免费订阅,,macOS · 独立 Mihomo,HTTPS 成功请求耗时中位数,3141,4.58,Mbps,,,,,,SS 015，HTTPS 3/3 通过，5 MB 下载完成，YouTube 要求登录，未验证播放,https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md
+016,2026-12-24,23:17,SellVPN 免费订阅,,macOS · 独立 Mihomo,HTTPS 成功请求耗时中位数,3505,3.67,Mbps,,,,,,SS 014，HTTPS 2/3 通过，5 MB 下载完成,https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md
+017,2026-12-24,23:17,SellVPN 免费订阅,,macOS · 独立 Mihomo,HTTPS 成功请求耗时中位数,1659,,,,,,,,SS 010，HTTPS 1/3 通过，5 MB 下载未测,https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md
+018,2026-12-24,23:17,SellVPN 免费订阅,,macOS · 独立 Mihomo,HTTPS 成功请求耗时中位数,1345,,,,,,,,SS 011，HTTPS 1/3 通过，5 MB 下载未测,https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md
